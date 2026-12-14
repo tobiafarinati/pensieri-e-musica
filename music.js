@@ -18,18 +18,19 @@
             var audioPlayers = [];
             var navLabels = {
                 it: { thoughts: "Pensieri", music: "Musica" },
-                en: { thoughts: "Thoughts", music: "Music" }
+                en: { thoughts: "Thoughts", music: "Music" },
+                fr: { thoughts: "Pensées", music: "Musique" }
             };
 
             function getInitialLang() {
                 var fromQuery = new URLSearchParams(window.location.search).get("lang");
-                if (fromQuery === "it" || fromQuery === "en") {
+                if (fromQuery === "it" || fromQuery === "en" || fromQuery === "fr") {
                     return fromQuery;
                 }
 
                 try {
                     var stored = localStorage.getItem("siteLang");
-                    if (stored === "it" || stored === "en") {
+                    if (stored === "it" || stored === "en" || stored === "fr") {
                         return stored;
                     }
                 } catch (e) {}
@@ -39,8 +40,8 @@
 
             function updateLangUrl(lang) {
                 var url = new URL(window.location.href);
-                if (lang === "en") {
-                    url.searchParams.set("lang", "en");
+                if (lang === "en" || lang === "fr") {
+                    url.searchParams.set("lang", lang);
                 } else {
                     url.searchParams.delete("lang");
                 }
@@ -48,7 +49,8 @@
             }
 
             function switchLang(lang) {
-                var safeLang = lang === "en" ? "en" : "it";
+                var safeLang = lang === "en" || lang === "fr" ? lang : "it";
+                var langQuery = safeLang === "it" ? "" : "?lang=" + safeLang;
                 var labels = navLabels[safeLang];
 
                 document.documentElement.lang = safeLang;
@@ -60,11 +62,11 @@
                 });
 
                 document.querySelectorAll(".nav-links a[data-nav='thoughts']").forEach(function (link) {
-                    link.setAttribute("href", safeLang === "en" ? "index.html?lang=en" : "index.html");
+                    link.setAttribute("href", "index.html" + langQuery);
                 });
 
                 document.querySelectorAll(".nav-links a[data-nav='music']").forEach(function (link) {
-                    link.setAttribute("href", safeLang === "en" ? "music.html?lang=en" : "music.html");
+                    link.setAttribute("href", "music.html" + langQuery);
                 });
 
                 document.querySelectorAll(".lang-switch a[data-lang], .lang-switch-desktop a[data-lang]").forEach(function (link) {

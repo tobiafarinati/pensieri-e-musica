@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#ffffff">
     <title>pensieri e musica</title>
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index.css?v=2">
 
     <svg style="position:absolute;width:0;height:0">
         <filter id="photocopy">
@@ -21,10 +21,6 @@
     <div class="site-title-desktop">
         <div class="nav-links"><a href="index.html" data-nav="thoughts" class="nav-active">Pensieri</a><span>–</span><a href="music.html" data-nav="music">Musica</a></div>
         <div class="indice-desktop">
-            <a href="#riva">Racconto sulla riva del mare</a>
-            <a href="#treno">Il treno</a>
-            <a href="#checce">“Che c’è?”</a>
-            <a href="#risveglio">Il risveglio</a>
             <a href="#volo">Il volo</a>
             <a href="#temporale">Il temporale</a>
             <a href="#noia">Noia, tristezza e tranquillità</a>
@@ -34,8 +30,8 @@
     </div>
 
     <div class="lang-switch-desktop">
-        <a class="active" onclick="switchLang('it')">it</a><span>—</span><a onclick="switchLang('en')">eng</a>
-        <div class="translation-note">*original texts are written in Italian; the English version is an AI-made translation that tries to preserve as closely as possible my style, rhythm, vocabulary and tension.</div>
+        <a class="active" onclick="switchLang('it')">it</a><span>—</span><a onclick="switchLang('en')">eng</a><span>—</span><a onclick="switchLang('fr')">fr</a>
+        <div class="translation-note"><span class="note-en">*original texts are written in Italian; the English version is an AI-made translation that tries to preserve as closely as possible my style, rhythm, vocabulary and tension.</span><span class="note-fr">*les textes originaux sont écrits en italien ; la version française est une traduction faite par IA qui essaie de préserver le plus fidèlement possible mon style, mon rythme, mon vocabulaire et ma tension.</span></div>
     </div>
 
     <div class="header">
@@ -44,15 +40,11 @@
             index
         </div>
         <div class="lang-switch">
-            <a class="active" onclick="switchLang('it')">it</a><span>—</span><a onclick="switchLang('en')">eng*</a>
+            <a class="active" onclick="switchLang('it')">it</a><span>—</span><a onclick="switchLang('en')">eng*</a><span>—</span><a onclick="switchLang('fr')">fr*</a>
         </div>
-        <div class="note-dropdown">*original texts are written in Italian; the English version is an AI-made translation that tries to preserve as closely as possible my style, rhythm, vocabulary and tension.</div>
+        <div class="note-dropdown"><span class="note-en">*original texts are written in Italian; the English version is an AI-made translation that tries to preserve as closely as possible my style, rhythm, vocabulary and tension.</span><span class="note-fr">*les textes originaux sont écrits en italien ; la version française est une traduction faite par IA qui essaie de préserver le plus fidèlement possible mon style, mon rythme, mon vocabulaire et ma tension.</span></div>
     </div>
     <div class="indice">
-        <a href="#riva" onclick="document.querySelector('.indice').classList.remove('open')">Racconto sulla riva del mare</a>
-        <a href="#treno" onclick="document.querySelector('.indice').classList.remove('open')">Il treno</a>
-        <a href="#checce" onclick="document.querySelector('.indice').classList.remove('open')">“Che c’è?”</a>
-        <a href="#risveglio" onclick="document.querySelector('.indice').classList.remove('open')">Il risveglio</a>
         <a href="#volo" onclick="document.querySelector('.indice').classList.remove('open')">Il volo</a>
         <a href="#temporale" onclick="document.querySelector('.indice').classList.remove('open')">Il temporale</a>
         <a href="#noia" onclick="document.querySelector('.indice').classList.remove('open')">Noia, tristezza e tranquillità</a>
@@ -61,94 +53,6 @@
     </div>
 
     <div class="content-wrapper">
-
-    <div class="box giallo" id="riva">
-        <div class="lang-it">
-        <p class="title">Racconto sulla riva del mare</p>
-        <p>siete mai stati in una spiaggia di dune?
-Può capitare, in certi giorni, in certe ore, di cui non ci è dato sapere gli intervalli o un tempo preciso, che soffi un vento altrettanto indecifrabile che continuamente cambia direzione. A tratti viene dal mare allora, non avendo ostacoli di grandi dimensioni, se non qualche imbarcazione o qualche pesce che in quel momento salta fuori dall’acqua, o qualche gabbiano che si è posato per lasciarsi un po’ trasportare, accumula senza sosta un'energia che riversa tutta sulla terra. A tratti viene invece dalla terra e in questo caso, essendo che questa è ben più ricca di ostacoli, di una quantità difficile da elencare, il moto si fa più turbolento.
-In queste condizioni può allora succedere che i granelli di sabbia comincino a muoversi. A guardarli da vicino sembrerebbe un moto caotico di particelle di materia brillante e semitrasparente giallastra che danzano in ogni direzione ma, se per caso dovessi allontanarti in volo dalla terra, allora potresti scorgere che, unitamente, si muovo in correnti distinguibili come per disfare le vecchie sculture e lasciare emergere qualcos’altro.
-Allora sempre dall’alto del tuo volo, oppure, anche, dalla sabbia multiforme nella quale potresti affondare molte dita, ti accorgeresti che qualcosa è cambiato, oppure che qualcosa si è mostrato. Allora, il vento, finito il suo gioco, si sarebbe calmato. Vedresti, probabilmente, come se fossero sempre state lì, e forse non dovresti porti la domanda, delle accozzaglie di lamiere, di detriti metallici, carcasse di vecchie imbarcazioni di ferro che da vari millenni si accumulano una sopra l’altra.
-Ora, con un leggero vento che sposta gli ultimi grani e che si snoda passando tra le lamiere, forse saresti invitato ad entrare in queste architetture frastagliate e rosse di ruggine e granulose e taglienti e accoglienti e cave e splendenti sotto il sole. “Avvicinati, fallo, non resistere alla curiosità, al dubbio!” Allora saresti entrata e io con te. Avremmo fatto i primi passi e subito, come quando si entra in una galleria, o in una grotta, oppure improvvisamente con la macchina si arriva ad un’altra quota, avremmo sentito la composizione dell’aria pesare in modo diverso sui nostri corpi. Con occhi incerti di chi non conosce e forse ha paura di scoprire, avremmo esplorato scoprendo molte cose. Con orecchie tese, di animale, inutilmente pronto allo scatto, avremmo udito scoprendo molte cose.
-Sentiremmo, con le nostre orecchie attente, le lamiere dare tetro e stridente suono dilatandosi e restringendosi con i cambiamenti del calore. Udiremmo anche il fruscio granulare della sabbia che si muove picchiettando e insinuandosi negli interstizi. Questo ci darebbe l'impressione di essere capitati in un luogo perduto, di solitudine e dimenticanza.
-Eppure ci accorgeremmo, ben presto, che dalla sabbia arida nascono in realtà delle piante verdissime, di foglie larghe e rade e che, dai rami non troppo robusti crescono dei frutti altrettanto verdi a macchioline gialle la cui polpa dolce e succosa esploderebbe tra le nostre labbra. Sarebbe un gusto mai sentito prima che altro non può essere, se non il risultato di questa specifica composizione chimica di ruggine, sabbia e lamiere intrise di una vita passata. Vedremmo, anche, dei fasci di luce entrare dalle fenditure e popolarsi di materia invisibile, come quando, dopo aver sbattuto le palpebre, guardando in un punto nel vuoto, la vista si popola di minuscoli esseri trasparenti simili a batteri che si muovono indiscreti sulla nostra retina.
-Attraversando queste grotte metalliche, tra i fruscii del vento che si trascina attraverso gli spifferi guidandoci come verso l’entrata, anche verso l’uscita, tra sabbie fredde e gelide poiché lontane dal sole da molti anni e tra raggi di luce che illuminano le nebbie del vuoto, ci renderemmo conto di non essere soli. Le pareti delle latte di quel rosso quasi scarlatto, così poroso, avevano trattenuto, silenziose, per millenni cellule e particelle di chi era passato; di mani grosse e salate e invecchiate con il rum alla cantilena di "quindici uomini sulla cassa del morto"; del duplice sangue secco di un vecchio e di un marlin, sedimento di una lotta estenuante nei mari cubani; di speranze nei mari polari su lamiere accartocciate dalla prepotenza dei ghiacci; dell’eco delle note di un organo che non si è mai spento del tutto nel buio delle profondità oceaniche.
-Sentiremmo, tra i fili del vento e tra i grani della sabbia dei mormorii sottili, come il vociferare lontano della gente qualunque dell’estate turistica. Tra queste e altre storie, ormai riconosceremmo anche le nostre stesse, l’uno dell’altro, i nostri stessi genii presi parte al racconto.
-Seguendo insieme le vie dell’uscita, essendo i nostri corpi e i nostri pensieri divenuti più leggeri, nella sospensione di un sospiro, nello sbattere delle palpebre, allora ci saremo capiti.
-</p>
-        </div>
-        <div class="lang-en">
-        <p class="title">Tale on the seashore</p>
-        <p>have you ever been to a beach of dunes?
-It can happen, on certain days, at certain hours, whose intervals or precise time we are not given to know, that a wind blows, just as indecipherable, which continuously changes direction. At times it comes from the sea, and then, having no obstacles of great size, except for some boat or some fish leaping out of the water at that moment, or some seagull that has landed to let itself be carried along a little, it ceaselessly accumulates an energy that it pours entirely onto the land. At times instead it comes from the land, and in this case, since the land is far richer in obstacles, in a quantity hard to list, the motion becomes more turbulent.
-In these conditions it may then happen that the grains of sand begin to move. Looked at up close it would seem a chaotic motion of particles of shining, semi-transparent yellowish matter dancing in every direction but, if by chance you were to fly away from the earth, then you might glimpse that, together, they move in distinguishable currents, as if to undo the old sculptures and let something else emerge.
-Then, still from high up in your flight, or else, also, from the multiform sand into which you could sink many fingers, you would notice that something has changed, or that something has shown itself. Then the wind, its game over, would have calmed down. You would see, probably, as if they had always been there, and perhaps you should not ask yourself the question, jumbles of sheet metal, of metallic debris, carcasses of old iron boats that for several millennia have been piling up one on top of the other.
-Now, with a light wind that moves the last grains and winds its way between the metal sheets, perhaps you would be invited to enter these jagged architectures, red with rust and grainy and sharp and welcoming and hollow and gleaming under the sun. “Come closer, do it, don’t resist the curiosity, the doubt!” Then you would have gone in, and I with you. We would have taken the first steps and at once, as when you enter a tunnel, or a cave, or suddenly in the car you reach another altitude, we would have felt the composition of the air weigh differently on our bodies. With the uncertain eyes of those who do not know and perhaps are afraid of discovering, we would have explored, discovering many things. With ears pricked, like an animal’s, uselessly ready to spring, we would have listened, discovering many things.
-We would hear, with our attentive ears, the metal sheets giving off a grim, screeching sound as they expand and contract with the changes of heat. We would also hear the granular rustle of the sand moving, pattering and slipping into the interstices. This would give us the impression of having stumbled into a lost place, of solitude and oblivion.
-And yet we would notice, very soon, that from the arid sand there in fact grow very green plants, with broad, sparse leaves, and that from the not-too-sturdy branches grow fruits just as green, speckled with yellow, whose sweet, juicy pulp would burst between our lips. It would be a taste never felt before, which can be nothing other than the result of this specific chemical composition of rust, sand and metal sheets soaked in a past life. We would see, too, beams of light entering through the cracks and filling with invisible matter, as when, after blinking, staring at a point in the void, our sight fills with tiny transparent beings, like bacteria, moving indiscreetly across our retina.
-Crossing these metallic caves, among the rustling of the wind dragging itself through the gaps, guiding us as if toward the entrance, and toward the exit too, among sands cold and icy because far from the sun for many years, and among rays of light illuminating the mists of the void, we would realise we were not alone. The walls of the tins, of that almost scarlet red, so porous, had held, silently, for millennia, cells and particles of those who had passed through; of big, salty hands grown old with rum to the chant of "fifteen men on the dead man’s chest"; of the twofold dried blood of an old man and a marlin, sediment of an exhausting struggle in Cuban seas; of hopes in polar seas on metal sheets crumpled by the overbearing ice; of the echo of the notes of an organ that has never entirely died out in the dark of the ocean depths.
-We would hear, among the threads of the wind and among the grains of the sand, thin murmurs, like the distant chatter of the ordinary people of the tourist summer. Among these and other stories, by now we would also recognise our own, each other’s, our very own genii taking part in the tale.
-Following together the ways of the exit, our bodies and our thoughts having become lighter, in the suspension of a sigh, in the blink of an eye, then we will have understood each other.
-</p>
-        </div>
-    </div>
-
-    <div class="box azzurro" id="treno">
-        <div class="lang-it">
-        <p class="title">Il treno</p>
-        <p>“Uno, due, tre, quattro, cinque, sei…” il mio battito non rallenta, tantomeno i pensieri che si accumulano disordinati davanti agli occhi non lasciandomi vedere niente. “Ma tanto è buio! cosa voglio vedere nella notte della stanza.” Eppure nel buio riesco vedere un nero ancora più profondo. “Tanto vale chiudere gli occhi, nero per nero, cosa cambia”. E invece chiudendo gli occhi vedo una piccola luce. Capisco di essere in una galleria. Un rumore regolare di ferraglie, “ah allora sono in un treno”. Attorno a me compaiono i sedili di stoffe colorate e polverose. Sembrano tutti vuoti. Faccio un giro, non trovo nessuno, allora torno al mio posto. Nel sedile di fianco, ora, ci sei tu. “Sei sempre stata lì?” Ti chiedo. “Oui” rispondi tu. Il treno esce dalla galleria e dal finestrino vediamo le luci della città e le folle muoversi frenetiche. Improvvisamente è come se dalle finestre del treno entrasse un cielo stellato, di piccoli puntini luminosi. “Infondo lo sapevo che tu eri qui, la tua assenza si allunga sulle mie giornate in un gusto sorprendete” ti sussurro all’orecchio. Ti guardo. Una ciocca di capelli, avvolta in un ruban verde smeraldo, mi sfiora il naso e mi fa il solletico. Tu allora sorridi. Una luce enorme si espande nel treno. Possiamo essere ovunque. E io voglio essere ovunque con te. Per paura di perderti ti prendo la mano e tu stringi forte la mia, mi tiri il braccio per avvicinarmi a te. Le tue e le mie labbra si incontrano delicatamente, “gusto di miele”, è il tuo lucida labbra. Tutto si fa buio. I nostri corpi si posano su delle lenzuola molto morbide e fresche, dalla finestra entra uno spiffero gelido. Ci stringiamo. Con il nostro calore la stanza si scalda. I nostri occhi si affinano, ora riusciamo ad intravedere la sagoma l’uno dell’altro. è bellissima la tua e la tua pelle di luna risplende nella stanza. La luce si piega sul tuo corpo, sulle lenzuola, sui nostri sguardi, sulle nostre gambe che si intrecciano, sulle tue dita che si poggiano sul mio viso, sui nostri respiri che si sono calmati. Il buio vede tutto, vede qualcosa di molto bello. Ora non è più tutto nero.
-</p>
-        </div>
-        <div class="lang-en">
-        <p class="title">The train</p>
-        <p>“One, two, three, four, five, six…” my heartbeat doesn’t slow down, nor do the thoughts piling up in disorder before my eyes, letting me see nothing. “But it’s dark anyway! what do I want to see in the night of the room.” And yet in the dark I manage to see an even deeper black. “Might as well close my eyes, black for black, what difference does it make”. And instead, closing my eyes, I see a small light. I understand I am in a tunnel. A regular rattle of old iron, “ah so I’m on a train”. Around me appear seats of coloured, dusty fabrics. They all seem empty. I take a walk around, I find no one, so I go back to my seat. In the seat beside me, now, there you are. “Have you always been there?” I ask you. “Oui” you answer. The train comes out of the tunnel and from the window we see the lights of the city and the crowds moving frantically. Suddenly it is as if a starry sky were coming in through the train windows, made of tiny luminous dots. “Deep down I knew you were here, your absence stretches over my days with a surprising taste” I whisper in your ear. I look at you. A lock of hair, wrapped in an emerald green ruban, brushes my nose and tickles me. Then you smile. An enormous light spreads through the train. We can be anywhere. And I want to be anywhere with you. Afraid of losing you I take your hand and you squeeze mine tight, you pull my arm to bring me closer to you. Your lips and mine meet delicately, “honey flavour”, it’s your lip gloss. Everything goes dark. Our bodies settle on very soft, cool sheets, an icy draught comes in through the window. We hold each other tight. With our warmth the room warms up. Our eyes sharpen, now we can make out each other’s silhouette. Yours is beautiful and your moon skin shines in the room. The light bends over your body, over the sheets, over our gazes, over our legs intertwining, over your fingers resting on my face, over our breaths that have calmed. The dark sees everything, it sees something very beautiful. Now it is no longer all black.
-</p>
-        </div>
-    </div>
-
-    <div class="box verde" id="checce">
-        <div class="lang-it">
-        <p class="title">“Che c’è?”</p>
-        <p>Vado in bici, pedalo lentissimo, non ho voglia di mettere energie nelle gambe per muovere le ruote, non ho voglia neanche di mettere energia nelle mani per premere i freni, allora schivo le persone che attraversano la strada e forse gli faccio venire un brivido, sfreccio tra le macchine senza rispetto, mi innervosiscono, vorrei che sparissero tutte. Ho voglia di piangere, i miei occhi cadono verso il fondo. Si riempiono leggermente di lacrime, appena, la vista si fa offuscata e immediatamente mi perdo nei miei pensieri. Allora il rumore della città si fa sordo e ovattato, le strade si svuotano. Penso che ho voglia di essere un weekender con te. Di partire un venerdì sera, dopo lavoro, prendere un treno che ci porta verso l’oceano. Potremmo andare in un paesino lì, e dormire nel primo albergo che troviamo. Oppure potremmo partire un sabato mattina con le bici e raggiungere l’oceano e mettere la tenda in un punto che ci piace. Magari nel punto più estremo dove soffia il vento e sembra portarci via insieme alla tenda. E noi saremmo abbracciati e ci terremmo stretti e ci diremmo parole molto sottili. Saremmo felici perché nonostante i nostri piani non funzionano mai alla fine troviamo il modo di avere un nostro piccolo posto, in cui nasconderci e sparire per qualche momento.
-Poi arriverebbe il mattino e il vento si poserebbe frizzante sui nostri visi e l’erba ci farebbe il solletico sulle caviglie e sui piedi. Allora io ti guarderei, ridendo perché sono contento, e tu faresti il tuo solito sorriso, forse mi chiedersti “che c’è?” Con il tuo italiano insicuro. Io ti risponderei “niente”.
-</p>
-        </div>
-        <div class="lang-en">
-        <p class="title">“Che c’è?”</p>
-        <p>I’m on my bike, pedalling very slowly, I don’t feel like putting energy into my legs to turn the wheels, I don’t even feel like putting energy into my hands to squeeze the brakes, so I swerve around the people crossing the street and maybe I send a shiver through them, I dart between the cars with no respect, they get on my nerves, I wish they would all disappear. I feel like crying, my eyes sink toward the bottom. They fill slightly with tears, just barely, my sight goes blurry and immediately I lose myself in my thoughts. Then the noise of the city turns dull and muffled, the streets empty out. I think I want to be a weekender with you. To leave on a Friday evening, after work, take a train that carries us toward the ocean. We could go to a little village there, and sleep in the first hotel we find. Or we could leave on a Saturday morning with our bikes and reach the ocean and pitch the tent in a spot we like. Maybe at the farthest point, where the wind blows and seems to carry us away together with the tent. And we would be in each other’s arms and hold each other close and say very thin words to each other. We would be happy because even though our plans never work out, in the end we find a way to have a little place of our own, in which to hide and disappear for a few moments.
-Then morning would come and the wind would settle, crisp, on our faces and the grass would tickle our ankles and our feet. Then I would look at you, laughing because I am happy, and you would give your usual smile, maybe you would ask me “che c’è?” in your unsure Italian. I would answer “niente”.
-</p>
-        </div>
-    </div>
-
-    <div class="box viola" id="risveglio">
-        <div class="lang-it">
-        <p class="title">Il risveglio</p>
-        <p>Finalmente mi stavo addormentando, era giunto quel momento in cui il presente, l’immaginazione, il futuro, l’irreale e la luce fioca del sonno si mescolano in un amalgama molto denso, che ti culla in un leggero moto ondoso di tragitti che si diramano in ogni direzione intrecciandosi in un senso e sciogliendosi nell’altro.
-Allora la sua presenza che si era allungata sul mio sonno si fece viva. Era lì di fianco a me, nel letto, e il suo respiro, dopo aver sussurrato qualche parola poco comprensibile, si era fatto di un ritmo calmo e disteso che appartiene alla notte.
-Già mezzo addormentato pensai al rumore delle onde del mare, molto piccole, della prima mattina. Dei sassolini di cui è composta la spiaggia spostarsi continuamente sotto la corrente al suono di un leggero sfrigolio.
-Sentivo pure la gente passare nella stradina, i primi risvegliatisi che camminano trascinando passi ancora assonnati e si godevano la luce calma dell’alba che sorge dritta davanti alla finestra.
-Allora vedevo una luce rossa entrare e infrangersi sulle tende che si muovevano alla brezza del mare. Un odore salato arrivava su di noi e sfiorava i nostri corpi. La luce si posava poi sul tuo corpo, e si infletteva e si curvava disegnando geometrie morbide e fantastiche, la tua pelle come un oasi nel deserto.
-Nel torpido risveglio, nella quiete e nella sicurezza dell’averti finalmente accanto a me aprivo gli occhi, ancora pesanti e gonfi dal sonno e vedevo il tuo volto riposato con un leggero sorriso accennato. Pensavo, finalmente, posso vederti così rilassata, così distesa, e tu non devi più preoccuparti di una doppia vita che ti lacera la memoria. Finalmente il mio e il tuo sguardo vivono lo stesso tempo, condividono la stessa memoria e il presente e il futuro si distendono allo stesso tempo in una sola direzione.
-Credevo a tutto ciò, con tutto il mio cuore che si era irradiato di un’intensa energia e calore che mi misero voglia di svegliarmi.
-Allora aprii gli occhi ancora pesanti e gonfi dal sonno. Tuttavia questa volta non vedevo il tuo volto rilassato riposarsi davanti al mio, e i rumori del mare e della sabbia non entravano dalla finestra. E la luce rossa era invece la luce sintetica del lampione e non illuminava le forme del tuo corpo e le pieghe della tua pelle.
-Sogno di svegliarmi, oppure cosa dovrei fare?
-</p>
-        </div>
-        <div class="lang-en">
-        <p class="title">The awakening</p>
-        <p>At last I was falling asleep, that moment had come in which the present, imagination, the future, the unreal and the dim light of sleep mix into a very dense amalgam, which cradles you in a gentle wave-like motion of paths branching off in every direction, intertwining one way and loosening the other.
-Then her presence, which had stretched out over my sleep, made itself felt. She was there beside me, in the bed, and her breathing, after whispering a few barely comprehensible words, had taken on that calm, unhurried rhythm that belongs to the night.
-Already half asleep I thought of the sound of the sea’s waves, very small, of the early morning. Of the pebbles that make up the beach shifting continuously beneath the current to the sound of a faint sizzle.
-I could also hear people passing in the little street, the first to have woken, walking with dragging, still-sleepy steps, enjoying the calm light of the dawn rising straight in front of the window.
-Then I saw a red light come in and break against the curtains that moved in the sea breeze. A salty smell reached us and brushed against our bodies. The light then settled on your body, and bent and curved, drawing soft and fantastic geometries, your skin like an oasis in the desert.
-In the torpid awakening, in the quiet and the safety of finally having you beside me, I opened my eyes, still heavy and swollen with sleep, and I saw your rested face with a faint hint of a smile. I thought, at last, I can see you like this, so relaxed, so at ease, and you no longer have to worry about a double life that tears your memory apart. At last my gaze and yours live in the same time, share the same memory, and the present and the future stretch out together in a single direction.
-I believed all of this, with all my heart, which had been irradiated with an intense energy and warmth that made me want to wake up.
-So I opened my eyes, still heavy and swollen with sleep. This time, however, I did not see your relaxed face resting before mine, and the sounds of the sea and the sand did not come in through the window. And the red light was instead the synthetic light of the streetlamp, and it did not illuminate the shapes of your body and the folds of your skin.
-Do I dream of waking up, or what should I do?
-</p>
-        </div>
-    </div>
 
     <div class="box bianco" id="volo">
         <div class="lang-it">
@@ -163,6 +67,12 @@ Il vecchietto, uno dei due, che assomigliava a mio nonno, mi chiese con voce tra
 The old man, one of the two, who looked like my grandfather, asked me in a calm voice how I had got here, and with a warm welcome, like when in the morning you taste a slice of hot bread whose warmth radiates from the mouth to the whole body, he invited me to taste some of the fruits he had gathered. The resting place was a rickety wooden gazebo, which, if not by miracle, perhaps still stood only because all the plants that had grown twisting around it held it up, creating a natural barrier against the sun, which filtered through making sparkles and luminous points lighting up the scene and the table overflowing with fruit. I don't remember much else of that encounter, perhaps the sun went down giving way to the cool breeze of dusk, perhaps the first stars appeared in the sky. I don't remember the taste of the fruit, only a sweet invitation to return whenever I flew over their meadows.
 </p>
         </div>
+        <div class="lang-fr">
+        <p class="title">Le vol</p>
+        <p>Je volais sur une vieille guimbarde rouillée, au fil des années il avait subi plusieurs réparations, mon avion. Il était tout rapiécé de plaques métalliques soudées à la va-vite, constellé de vis aux jointures. Moi, il me plaisait tel qu’il était, cela lui donnait un air vécu, un véritable avion d’avant-guerre. Beaucoup le qualifiaient seulement d’amas métallique d’engrenages, et pourtant jusqu’ici il m’avait porté partout où j’avais voulu, planant majestueux dans des ciels de toutes les couleurs, le rosé du matin, l’orangé du couchant, dans cette couleur papier à sucre grisâtre qui précède les orages quand on voit les nuages au loin, dans le ciel limpide de l’été à peine éclos en mille fleurs et odeurs, dans le gris sombre des orages. Une fois nous avons même traversé une tempête d’éclairs dont le jaune fendait les nuages rangés et compacts dans le ciel, on aurait presque dit qu’en cherchant à les percer pour monter au-dessus d’eux nous allions nous froisser comme du papier, mais il n’en fut rien. Cette fois-là nous avons percé les nuages et nous sommes arrivés au soleil resplendissant, un bleu saphir très intense au-dessus, et en dessous, les nuages, qui depuis la terre semblaient si gris, étaient au contraire de gros et doux draps blancs, écumants comme les vagues de la mer en tempête, comme la mousse dans la baignoire. La tôle de l’avion resplendissait au soleil d’une beauté non naturelle, comme si toutes ces bosses, ces coutures, ces rapiéçages et cette couleur rougeâtre de la rouille qui semblait en dessiner les détails ne pouvaient être que les siens. Cette fois-là, là-haut au-dessus des nuages, j’ai décidé que je devais apprendre à voler. Au fond de moi je savais déjà que j’y arriverais, c’était comme si je connaissais déjà la technique, innée dans ma structure chromosomique. Je savais déjà que pour prendre mon envol j’aurais dû prendre de l’élan ou bien me lancer d’un endroit surélevé, bien des fois je m’étais imaginé me lancer des tours d’Urbino et survoler les prairies et glisser sur le vent en traversant les collines verdoyantes pour rejoindre les cimes enneigées. Je savais déjà que pour voler j’aurais dû saisir les flots du vent, percevoir les moindres vibrations et les courants ascendants traverser mon corps, sentir les souffles du vent me hérisser les poils et alors comprendre que c’était le moment d’écarter les bras et d’ouvrir les mains pour remonter le courant. Cela, je l’avais appris en observant les courants de vent très forts qui se formaient entre les ruelles d’Urbino, ou bien en regardant la mer et en pouvant reconnaître quelques secondes à l’avance quand la rafale allait arriver, en voyant la mer se rider de petites vaguelettes, les gabbianelle. J’avais aussi appris à voir le vent qui me portait vers le haut, il m’apparaissait comme une soie blanche très légère, si fine qu’elle en était pratiquement transparente et qu’on ne pouvait la voir que lorsqu’elle se pliait dans la bonne direction par rapport à la lumière. Alors j’ai pris mon courage, je pouvais y arriver, j’avais déjà rêvé de pouvoir voler et dans mes rêves j’avais déjà mis en pratique mes théories. J’ai fait un pas en direction de la portière avant, je l’ai ouverte en grand et une bouffée de vent glacé de haute altitude m’a renversé, juste après est arrivée la chaleur tiède du soleil, je me suis approché et sans hésiter je me suis jeté dans le vide. Je me suis laissé caresser par le vent qui m’enveloppait et, sans rien demander, me berçait entre ses grands bras invisibles, j’ai écarté les jambes et les bras comme si c’étaient des ailes, et aussitôt j’ai saisi les rênes du vent, pouvant le contrôler selon que je les refermais en cherchant à les joindre ou que je les écartais en cherchant à embrasser l’horizon. Si je voulais tourner à droite ou à gauche il me suffisait de pencher le bras correspondant vers la terre, alors aussitôt mon corps pivotait et virait doucement dans la bonne direction. Bien sûr il me fallait de la concentration pour saisir les subtiles variations des vents par lesquels notre ciel est invisiblement gouverné, dès que je me distrayais, en effet, je perdais de l’altitude. C’est ainsi que je suis arrivé à effleurer les nuages qui, avec la folle vitesse que j’avais acquise, s’ouvraient en une brèche derrière mon passage, laissant entrevoir les immenses prairies que je survolais. Je ne pouvais pas ne pas m’approcher, je voulais sentir l’odeur parfumée que les fleurs et l’herbe libèrent quand elles sont réchauffées par le soleil, je voulais sentir la terre libérer lentement sa tiédeur et son humidité, je voulais filer et tournoyer et faire des acrobaties entre les branchages en découvrant ainsi tant de nuances de vert que je ne pensais même pas qu’elles puissent exister, et les feuilles toutes différentes et l’odeur de mousse sur les troncs des arbres, traversant des bois et puis soudain me retrouvant, à perte de vue, au-dessus de prairies immenses toutes labourées dans des directions différentes et chacune avec son propre degré de brun, de jaune, de vert et d’autres couleurs de fleurs qui pointaient ici et là comme dans une peinture pointilliste, se mêlant en un amalgame de couleurs qui me surprenait toujours. En arrivant au sol, toujours en saisissant les spirales du vent, j’effleurais des plans d’eau et des lacs et des mers qui jaillissaient derrière mon passage et dans l’eau transparente je pouvais voir les poissons qui s’approchaient de la surface, intrigués par mon passage, et les algues vert émeraude bouger comme des cheveux dans un mouvement sinueux. Puis je remontais à nouveau dans le ciel. C’est lors de l’une de ces remontées que j’ai aperçu d’en haut une vieille maisonnette de campagne, mais pas ce rustique parfois vulgaire et décadent, elle avait quelque chose de féerique, de joyeux, elle était entourée de champs d’arbres portant toutes sortes de fruits. Je n’ai pas pu ne pas remarquer, bien que, désormais emporté par les courants, je me trouve très haut, deux silhouettes humaines, petites comme des fourmis, occupées à s’affairer à la récolte de tant de bonté de la nature ; de leurs mains sages, qui connaissent les temps de la nature et sont imprégnées d’un savoir terrestre, elles choisissaient quel fruit était prêt et lequel devait encore être laissé à mûrir. Intrigué, je me suis approché et dans un instant de distraction j’ai perdu le contrôle de mon vol. J’ai fini, roulant dans une culbute, sous une longue rangée de pommiers aux pommes rouges.
+Le petit vieux, l’un des deux, qui ressemblait à mon grand-père, m’a demandé d’une voix tranquille comment j’étais arrivé ici, et avec un accueil tiède, comme quand le matin tu goûtes la tranche de pain chaud dont la chaleur rayonne de la bouche à tout le corps, il m’a invité à goûter quelques-uns des fruits qu’il avait récoltés. Le lieu du repos était une tonnelle en bois branlante qui, sinon par miracle, tenait peut-être encore debout grâce à toutes les plantes qui avaient poussé en s’enroulant autour d’elle, créant une barrière naturelle contre le soleil, qui filtrait en créant des paillettes et des points luminescents, éclairant la scène et la table débordante de fruits. Je ne me souviens pas de grand-chose d’autre de cette rencontre, peut-être le soleil est-il descendu, laissant la place à la brise fraîche du crépuscule, peut-être les premières étoiles sont-elles apparues dans le ciel. Je ne me souviens pas du goût des fruits, seulement d’une douce invitation à revenir chaque fois que je survolerais leurs prairies.
+</p>
+        </div>
     </div>
 
     <div class="box grigio" id="temporale">
@@ -174,6 +84,11 @@ The old man, one of the two, who looked like my grandfather, asked me in a calm 
         <div class="lang-en">
         <p class="title">The storm</p>
         <p>The storm for me is a moment of pause. We should all stop, immediately interrupt whatever we are doing and stay to watch the sky as it changes and transforms swiftly, and the clouds being swept away by the wind, and they are big and soft and grey and dark and frightening, at times. And the rain coming down hard, then softly, then slanting, and it beats on the rooftops, on the metal sheets, on the cars, on the leaves of the trees, on the windows, on the umbrellas, on our heads, on the caravans, on the tents, and how lovely it is to be in a tent when it rains! Then the rain comes in through the window too and wets everything, the sheets, the pillow, and I stay there, until I get wet too. The room fills with water and floods and the whole house becomes an enormous strange swimming pool, with different basins full of floating objects. Outside too everything floods, but not with muddy water, on the contrary, crystal clear and gleaming, transparent, where insects and animals and humans swim, and the objects that were inside people's houses too. Everything pours into the streets that become like a sea or a lake, or perhaps, better, a stream full of currents. A toy plastic boat floats along the street, just like a flip-flop that also looks like a little boat. Pencils and pens and glasses, forks, knives and plates, combs, books, toothbrushes and toothpaste, computers and telephones, chairs, tables, coffee tables and living room tables, shelves, beds, paintings, vases, rugs, curtains, sheets, pillows and mattresses, dishwashers and washing machines and dryers, and all the appliances that populate our houses. Everything ends up in the street and sinks into the transparent water and is absorbed by the earth. Then everything disappears and empty houses remain, without problems, without bad thoughts, without objects that work or that don't work or that barely work or that have grown old. Then the sun comes out and everything has been washed away with the rain and the clouds, all the grey and mean things; even though I like the storm very much. And after the rain, when the sun comes out, I feel calm, with that distant rumbling, and I see the fallen leaves and the branches and the sun striking and radiating through the clouds. Everything becomes lighter and more rarefied and more harmless, it seems to me. The storm was so mean and yet it only freshened the air. 
+</p>
+        </div>
+        <div class="lang-fr">
+        <p class="title">L’orage</p>
+        <p>L’orage, pour moi, est un moment de pause. Nous devrions tous nous arrêter, interrompre tout de suite ce que nous sommes en train de faire et rester à regarder le ciel qui change et se transforme vite, et les nuages qui sont balayés par le vent et qui sont gros et doux et gris et sombres et effrayants, parfois. Et la pluie qui tombe fort, puis doucement, puis de travers, et frappe sur les toits des maisons, sur les tôles, sur les voitures, sur les feuilles des arbres, sur les fenêtres, sur les parapluies, sur nos têtes, sur les caravanes, sur les tentes, et que c’est beau d’être sous la tente quand il pleut ! puis la pluie entre aussi par la fenêtre et mouille tout, les draps, l’oreiller, et moi je reste là, jusqu’à ce que je sois mouillé moi aussi. La chambre se remplit d’eau et s’inonde et toute la maison devient une énorme piscine étrange, avec différents bassins pleins d’objets qui flottent. Dehors aussi tout s’inonde, mais pas d’une eau boueuse, au contraire très limpide et resplendissante, cristalline, où nagent des insectes et des animaux et des humains, et aussi les objets qui étaient dans les maisons des gens. Tout se déverse dans les rues qui deviennent comme une mer ou un lac, ou peut-être, mieux, un ruisseau plein de flots. Un petit bateau-jouet en plastique flotte dans la rue, tout comme une tong qui a l’air, elle aussi, d’un petit bateau. Les crayons et les stylos et les verres, les fourchettes, les couteaux et les assiettes, les peignes, les livres, les brosses à dents et le dentifrice, les ordinateurs et les téléphones, les chaises, les tables, les tables basses et les tables de salon, les étagères, les lits, les tableaux, les vases, les tapis, les rideaux, les draps, les oreillers et les matelas, les lave-vaisselle et les lave-linge et les sèche-linge, et tous les appareils électroménagers qui peuplent nos maisons. Tout finit dans la rue et s’enfonce dans l’eau transparente et est absorbé par la terre. Alors tout disparaît et il reste des maisons vides, sans problèmes, sans mauvaises pensées, sans objets qui fonctionnent ou qui ne fonctionnent pas ou qui fonctionnent mal ou qui ont vieilli. Puis le soleil apparaît et tout s’en est allé avec la pluie et les nuages, toutes les choses grises et méchantes ; même si moi, l’orage, je l’aime beaucoup. Et après la pluie, quand le soleil apparaît, je me sens tranquille, avec ce grondement lointain, et je vois les feuilles tombées et les branches et le soleil qui frappe et rayonne entre les nuages. Tout devient plus léger et plus raréfié et plus inoffensif, il me semble. L’orage était si méchant et pourtant il n’a fait que rafraîchir l’air.
 </p>
         </div>
     </div>
@@ -229,6 +144,31 @@ White and grey.
 There, those are the clouds I like — the big, enormous, white and grey ones, with muffled thunder accompanying them, and then a little wind picks up. The rain falls and the leaves turn over, and the grey and the green are beautiful. The grey, even though it is sad and boring, makes the other colours stand out. The green and the grey of the storm bring me tranquility. 
 </p>
         </div>
+        <div class="lang-fr">
+        <p class="title">Ennui, tristesse et tranquillité</p>
+        <p>Quelle tristesse, quel ennui, quelle tranquillité, trois mots qui sont si différents et pourtant vont si bien ensemble. Je m’étonne qu’un mot aussi beau que tranquillité puisse aller si bien avec les deux autres, si négatifs, je n’y avais jamais pensé.
+Assis à table j’ai mangé une salade très triste, le bruit flou des voitures qui passent derrière la haie, le bruissement du bambou et des feuilles, la pièce vide qui se remplit d’objets d’autres maisons, d’objets imprégnés de souvenirs. Les rideaux bougent légèrement et tombent jusqu’au sol, entre les ouvertures je vois le jardin inondé de soleil. Quelle tristesse, quel ennui, quelle tranquillité, cette journée de fin août.
+Chaque objet se repose, les livres sont rangés sur la bibliothèque dans le coin, les plantes retombent et ont l’air tristes elles aussi, les tableaux restent immobiles, droits (pourquoi n’a-t-on pas plutôt l’habitude de les mettre un peu de travers ?), la cheminée est éteinte et attend l’hiver pour se remettre en marche, le tapis sent le vieux, l’humidité, la poussière, et le pauvre ! qu’on piétine toujours ; la housse du canapé s’est décolorée. Accroché à la cheminée, un chapeau de fourrure avec une queue (on dirait une marmotte qui gît là, desséchée). Ce Kundera aussi me rend triste, s’il pouvait écrire quelque chose de plus gai !
+J’attends que quelque chose arrive, mais rien n’arrive, une attente décourageante. Je n’ai pas de projets, que vais-je faire ? Où irai-je ? Tu m’oublieras ? Et toi ? Et toi ?
+Trop de choses m’attendent et je n’arrive pas à les prendre en main, peut-être attendrai-je qu’elles arrivent.
+
+Si je regardais le ciel
+Je pourrais comprendre où je suis
+Et toi, où es-tu, toi
+Un avion passe ?
+Et les nuages, comment sont-ils ?
+Sont-ils gros et blancs
+Ou bien raréfiés et déchirés
+J’aime une vue au parc
+Une villa,
+le magnolia,
+Le ciel bleu
+Et un nuage géant
+Blanc et gris.
+
+Voilà, ce sont ces nuages-là que j’aime, les gros, les énormes, blancs et gris, accompagnés de tonnerres ouatés, et puis un peu de vent se lève. La pluie tombe et les feuilles se retournent, et le gris et le vert sont magnifiques. Le gris, même s’il est triste et ennuyeux, fait ressortir les autres couleurs. Le vert et le gris de l’orage me rendent tranquille.
+</p>
+        </div>
     </div>
 
     <div class="box verde" id="rovine">
@@ -244,6 +184,13 @@ Spostando lo sguardo un po' più su, capivo che quella colonna altro non era che
         <p>That time, for a moment, images appeared before my eyes like a dazzle, a flash, barely more than a second, and then just as they had arrived, they had gone, leaving in me a strange sensation of emptiness, of nostalgia for something that had not been completed, that had lasted a single instant and yet should have been endless. 
 They were white ruins, of marble, eroded by the rain that had carved them slowly, by the bacteria and tiny creatures that had made them their home, by the stream that ran alongside carving them in a sinuous curve. Green moss grew where the water cascaded on the marble block — a column whose capital bore a floral decoration bursting in a thousand curls and curlicues. With time, having found at last and forever the place of its rest, the plants had claimed the ground as their own, growing immeasurably and blending with those human decorations that were so harmonious, inspired by nature itself. A tendril of a climbing plant aligned in perspective, from my vantage point, with the curl of the capital, and I could not help but feel saddened thinking of the grey industrial product that, sovereign of our times, had drawn us completely away from the subtle harmony that governs natural beings, constraining us to a useless toil. 
 Shifting my gaze a little higher, I understood that that column was nothing but the remains of an art-nouveau palazzo, itself by now decadent. I had been struck by the parapet of the small balcony on the central window of the second floor, which probably opened onto the corridor from which one could access the various rooms of the palazzo. It is hard for me to describe that tangle of iron strips arranged in an ornament seemingly inspired by the forms of certain shells, which unfurl in spirals hiding the mystery of the sea. The rest of the house, too, was covered by a thick ivy that barely let one glimpse its shape. I liked watching how the sunlight entered through that central window, cutting itself along the geometric silhouette and casting on the walls an oblique beam of light that illuminated the density of the air and those particles floating in perpetual motion, shifting at the passing of my gaze. Those particles reveal the subtle intimacy of absence, filling the emptiness of the room imperceptibly, creating a luminous solid of impossible matter.  
+</p>
+        </div>
+        <div class="lang-fr">
+        <p class="title">Ruines</p>
+        <p>Cette fois-là, pendant un instant, des images se manifestèrent devant mes yeux comme un éblouissement, un éclair, à peine plus d’une seconde, et puis, comme elles étaient arrivées, elles s’en étaient allées, laissant en moi une étrange sensation de vide, de nostalgie de quelque chose qui ne s’était pas accompli, qui n’avait duré qu’un seul instant et qui pourtant aurait dû être interminable.
+C’étaient des ruines blanches, de marbre, érodées par la pluie qui les avait creusées lentement, par les bactéries et les petits êtres qui en avaient fait leur maison, par le ruisseau qui passait à côté en les creusant d’une courbe sinueuse. De la mousse verte poussait là où l’eau ruisselait sur le bloc de marbre, une colonne dont le chapiteau portait une décoration florale qui éclatait en mille boucles et fioritures. Avec le temps, ayant désormais trouvé pour toujours le lieu de son repos, les plantes en avaient fait leur propre terrain, poussant démesurément et se mêlant à ces décorations humaines qui étaient si harmonieuses, inspirées de la nature elle-même. Une vrille d’une plante grimpante s’alignait en perspective, de mon point de vue, avec la volute du chapiteau, alors je ne pouvais que m’attrister en pensant au gris produit industriel qui, souverain de notre temps, nous avait complètement éloignés de la subtile harmonie qui gouverne les êtres naturels, nous contraignant à une fatigue inutile.
+En déplaçant le regard un peu plus haut, je comprenais que cette colonne n’était rien d’autre que le reste d’un palais de style Art nouveau, désormais lui aussi décadent. J’avais été frappé par le garde-corps du petit balcon de la fenêtre centrale du deuxième étage, qui donnait probablement sur le couloir par lequel on pouvait accéder aux différentes pièces du palais. Il m’est difficile de décrire cet enchevêtrement de lanières de fer qui se disposaient en un ornement qui semblait inspiré peut-être des formes de certains coquillages, qui s’ouvrent en spirales en cachant le mystère de la mer. le reste de la maison, lui aussi, était recouvert d’un lierre touffu qui en laissait à peine entrevoir la forme. j’aimais voir comment la lumière du soleil entrait par cette fenêtre centrale en se découpant sur la silhouette géométrique et en projetant sur les murs un faisceau de lumière oblique qui éclairait la densité de l’air et ces particules qui flottent dans un mouvement perpétuel, se déplaçant au passage de mon regard. Ces particules dévoilent la subtile intimité de l’absence en remplissant le vide de la pièce de manière imperceptible, créant un solide lumineux de matière impossible.
 </p>
         </div>
     </div>
@@ -1085,13 +1032,433 @@ But be careful, it is easy to trip and fall.
 There are things that let themselves be seen only by climbing backwards and others that refuse, that are afraid of that climb that forces them to expose themselves so much; stubborn in their appearance and their mask, they take cruel revenge on whoever climbs backwards to see the rest, Peñaloza's field or the poplars of the cemetery.
 </p>
                 </div>
+        <div class="lang-fr">
+        <p class="title">Build a dotted line society</p>
+        <p>[extrait du mémoire de master]
+
+Après avoir lu mes conclusions, qui d’ailleurs, comme je l’ai dit, n’annonçaient pas tant la fin d’un parcours que, au contraire, son début, je voudrais maintenant, justement, marquer ce début par des instructions. Des instructions pour la vie, ou bien la vie mode d’emploi, des instructions pour imaginer, pour vivre, pour vivre l’imagination, pour imaginer comment vivre ou pour vivre comme on imagine.
+
+Ce chapitre est peut-être aussi un recueil, un contenant, une boîte dans laquelle j’ai mis toutes les choses que j’aurais voulu connaître avant, ou bien que je connaissais déjà mais qui n’entraient pas directement dans le mémoire. Ce chapitre justifie ce qui ne pouvait pas être justifié dans les autres. Pourtant il en fait tout de même partie et, puisqu’il est très instinctif, il est peut-être le plus communicatif, éloquent, empathique. Cette section est une erreur, une rupture dans l’ordre suivi jusqu’ici, c’est la partie qui m’amuse le plus.
+
+Ce n’est certes pas un recueil complet — qui pourrais-je bien être pour y parvenir ? D’ailleurs peut-être que personne n’y parviendrait vraiment. Il est, au contraire, très incomplet.
+
+Y apparaissent Yoko Ono, Perec, Sottsass, Sophie Calle et Paul Auster, Marcel Proust et Julio Cortázar. Vous vous demanderez quel rapport ont ces auteurs les uns avec les autres ? Peut-être qu’entre certains on peut tracer une fine ligne qui les renferme dans un même ensemble, mais un ensemble de quoi ? Ce que je veux dire, c’est qu’il s’agit de la partie la plus personnelle, celle où j’ai permis à ma sensibilité de choisir un à un les textes inclus ici. Je dirais qu’ils ont tous en commun une certaine légèreté, une sensibilité aiguë envers la réalité. Il me semble que tous ces auteurs, l’un en donnant des instructions explicites, l’autre en racontant sa propre expérience, l’autre encore en explorant méticuleusement les sillons de sa propre mémoire, ont compris comment saisir la marge utopique de la réalité, la marge irréelle du réel.
+
+D’un côté, nous avons Perec qui, en scrutant attentivement le quotidien et le détail, parvient à créer une fervente imagination du possible, de ce qui n’existe pas encore mais gît, latent, dans ce qui aux yeux de beaucoup passe inaperçu.
+De l’autre, il y a Yoko Ono qui cherche tout de suite à briser le réel pour formuler de nouvelles perspectives inédites. Yoko Ono travaille de manière subversive en cherchant à vider les conventions, elle les pense de façon presque impossible et irréelle. Si Perec, dans la marge de l’imagination, est beaucoup plus rationnel et méthodique, Yoko Ono, elle, se laisse emporter par le fleuve en crue de l’irrationnel. Ses instructions ne sont pas des tâches ou des instructions au sens traditionnel, ou plutôt elles pourraient être réalisables à la limite du possible, mais elles restent malgré tout surtout des actes imaginatifs mentaux.
+
+Différente est l’approche de Sottsass quand il parle de son enfance et des émotions qu’il a découvertes et apprises. Certes, il ne nous donne pas d’instructions, il ne nous demande pas de créer des situations : il montre, à travers son expérience et ses mots délicats et intimes, comment on peut apprendre à travers l’observation très naïve de la vie quotidienne. Sottsass « montre » que les instructions imaginatives que Yoko Ono, Perec ou Sophie Calle systématisent et explicitent ne sont, en réalité, rien d’autre que des manières naturelles d’être au monde : il suffit de s’en rendre compte. Sottsass ne nous dit pas de faire ceci ou cela, il nous montre comment lui a regardé et ressenti, afin que nous, en apprenant de lui, puissions développer une empathie perceptive profonde et naïve avec ce qui nous entoure. Cette même énergie intime émerge dans son œuvre Metafore, par laquelle il nous communique la sensation de vide et de fragile caractère transitoire inhérente à l’existence humaine.
+Superstudio aussi, dans leurs Actes fondamentaux, cherche à montrer plutôt qu’à expliquer. Les cinq actes élémentaires – vie, éducation, cérémonie, amour, mort – deviennent des « instructions visuelles » pour apprendre la poétique de l’attention. Superstudio parvient à créer un langage poétique personnel et éloquent, de méditation visuelle, de sacralisation et d’imagination du quotidien.
+
+Puis Proust, s’émerveillant tant du sentiment éprouvé en mordant dans une madeleine, après la gorgée de thé, cherche à donner une explication à un tel émerveillement et, ce faisant, il nous fournit involontairement une méthode : dans le monde de tous les jours, dans les expériences que nous vivons continuellement, est en réalité renfermé, différemment pour chacun de nous, un monde beaucoup plus complexe. Ce monde peut être exploré à notre guise, en se tournant vers l’esprit pour « trouver la vérité », pour la chercher, et pas seulement, pour la créer. Ce monde caché qui se dissimule dans les plis de l’expérience est un processus non seulement de recherche mais aussi de construction. Un processus qu’il faut répéter, réitérer plusieurs fois pour le comprendre et le connaître complètement, peut-être.
+
+Sophie Calle et Paul Auster nous montrent en revanche comment le quotidien peut devenir un jeu, un défi, et comment ces actes imaginatifs que nous nous imposons au quotidien peuvent changer notre vision de la réalité. Cortázar aussi nous demande de briser la rigidité du quotidien pour nous montrer qu’il ne faut pas grand-chose pour avoir une vision différente de ce que nous vivons. Si, en montant l’escalier, au lieu de regarder devant nous le défilé monotone des marches, nous regardions en arrière, alors nous nous apercevrions, par exemple, du dévoilement d’un paysage.
+
+Si ces auteurs devaient répondre à la question « comment imaginer le quotidien ? », ils répondraient qu’il n’est pas besoin d’outils complexes pour transformer l’ordinaire en extraordinaire, il suffit seulement d’avoir un regard différent. Qu’il soit attentif, naïf, subversif, introspectif, ce qui compte c’est de reconnaître que la marge utopique qui entoure la réalité est toujours présente, en attente d’être découverte.
+
+Et maintenant que le préambule pour justifier ce chapitre est terminé, il ne vous reste plus qu’à vous amuser, j’espère, en lisant les fleurs que j’ai cueillies.
+
+[les textes cités ci-dessous sont reproduits tels qu’ils apparaissent dans la version italienne du mémoire]
+
+--------------------
+
+
+<span class="autore">Yoko Ono</span> – <i>Grapefruit</i>
+
+<i>Room piece I</i> 
+
+Stay in a room for a week.
+Do not take anything except water.
+Have someone whisper to you in
+the end of the week.
+
+--------------------
+
+<i>Room piece II</i>
+
+Stay in a room for ten days.
+Do not eat.
+Smoke.
+Whisper to each other in the
+end of the ten days.
+
+1963 winter
+
+--------------------
+
+<i>Room piece III</i>
+
+Stay in a room for a month.
+Do not speak.
+Do not see.
+Whisper in the end of the month.
+
+1963 winter
+
+--------------------
+
+<i>City piece</i> 
+
+Walk all over the city with an empty
+baby carriage. 
+
+1961 winter
+
+--------------------
+
+<i>City piece</i>
+
+Step in all the puddles in the city. 
+
+1963 autumn
+
+--------------------
+
+<i>Whisper piece</i>
+
+a) Whisper. Ask the wind to take it to the
+end of the world.
+b) Whisper to the clouds. Ask them to remember
+c) Whisper what happened that day to the
+reeds. Weave a pair of sandals with them and
+send it to a friend.
+d) Whisper all your secret thoughts to a tree.
+Make a guitar out of it and send it to a
+woman.
+e) Whisper a secret to a young tree. Make a
+chair out of it and send it to a man.
+f) Whisper your name to a stone. Send it to
+a stranger.
+g) Whisper the first word that came to you
+to a person next to you. 
+
+1961 spring
+
+--------------------
+
+<i>Map piece</i> 
+
+Draw an imaginary map.
+Put a goal mark on the map where you
+want to go.
+Go walking on an actual street according
+to your map.
+If there is no street where it should be
+according to the map, make one by putting
+the obstacles aside.
+When you reach the goal, ask the name of
+the city and give flowers to the first
+person you meet.
+The map must be followed exactly, or the
+event has to be dropped altogether.
+Ask your friends to write maps.
+Give your friends maps. 
+
+1962 summer
+
+--------------------
+
+<i>Mask piece I</i> 
+
+Make a mask larger than your face.
+Polish the mask every day.
+In the morning, wash the mask instead
+of your face.
+When somebody wants to kiss you,
+let the person kiss the mask instead. 
+
+1961 winter
+
+--------------------
+
+<i>Clock piece</i> 
+
+Select a clock.
+Set it on time.
+You may rewind the clock but never
+reset it.
+Call it your life clock.
+Live accordingly. 
+
+1964 spring
+
+--------------------
+
+<i>Mirror piece</i>
+
+Instead of obtaining a mirror,
+obtain a person.
+Look into him.
+Use different people.
+Old, young, fat, small, etc. 
+
+1964 spring
+
+--------------------
+
+<i>Room piece</i> 
+
+When a room is needed, obtain a person instead
+of a room.
+Live on him.
+When another room is needed, obtain another
+person instead of another room.
+Live on them. 
+
+1964 spring
+
+--------------------
+
+<i>Mask piece</i> 
+
+Wear a blank mask.
+Ask people to put in wrinkles, dimples,
+eyes, mouth, etc., as you go. 
+
+1964 spring 
+
+--------------------
+
+<i>Name piece</i> 
+
+Change your name by the period
+of your age.
+By the year.
+By the day.
+By occasions.
+By the color of your dress. 
+
+1964 spring
+
+--------------------
+
+<i>Hand piece</i>
+
+Raise your hand in the evening light
+and watch it until it becomes transparent
+and you see the sky and the trees through it.
+
+--------------------
+
+<i>Body piece</i> 
+
+Stand in the evening light until you
+become transparent or until you fall
+asleep. 
+
+1961 summer
+
+--------------------
+
+<i>Air talk</i>
+
+It's sad that the air is the only
+thing we share.
+No matter how close we get to each other,
+there is always air between us.
+It's also nice that we share the air.
+No matter how far apart we are,
+the air links us. 
+
+From Lisson Gallery brochure '67
+
+--------------------
+
+Build a house
+that serves only to
+make way for the rain
+Wet Bed. nice and cool to make love in
+Spiral staircase for the rain to
+run spirally Rooms that change rain into different
+fountains of various movements
+Rooms that change rain into one hundred
+pieces of happy music
+A house that allows rain to be part of
+it and therefore the thought of a rainy
+day is not an unpleasant one anymore.
+
+From 8 architecture pieces dedicated to a phantom architect. 
+1965 spring
+
+--------------------
+
+Build a dotted line house
+Let people imagine the missing parts (a)
+Let people forget about the missing
+parts (b) 
+
+From 8 architecture pieces dedicated to a phantom architect. 
+1965 spring
+
+--------------------
+
+A floating city
+The second level world
+Upstairs on the clouds
+Mountains and rain roaring underneath
+Like venice, we have to commute by
+boat through air currents to visit
+each others floating houses.
+Cloud gardens to watch all day.
+ 
+From The soundless music (original text in Japanese) 
+1950
+
+--------------------
+
+
+<span class="autore">Georges Perec</span> 
+<i>Specie di spazi</i>
+
+Su uno spazio inutile
+
+Più d’una volta ho provato a pensare a un appartamento nel quale ci fosse una stanza inutile, assolutamente e deliberatamente inutile. Non sarebbe stato un ripostiglio, non sarebbe stata una camera da letto supplementare, né un corridoio, né uno sgabuzzino, né un angolino. Sarebbe stato uno spazio senza funzione. Non sarebbe servito a nulla, non avrebbe rinviato a nulla.
+Mi è stato impossibile, nonostante i molti sforzi, seguire fino in fondo questa idea, quest’immagine. Il linguaggio stesso, mi sembra, si è rivelato inadatto a descrivere questo nulla, questo vuoto, quasi si potesse parlare soltanto di quel che è pieno, utile e funzionale.
+Uno spazio senza funzione. Non «senza funzione precisa», ma precisamente senza funzione; non pluri-funzionale (questo, lo sanno fare tutti), ma afunzionale. Non sarebbe certo stato uno spazio unicamente destinato a «liberare» gli altri (stanzino, ripostiglio, armadio a muro, guardaroba, ecc.) ma uno spazio, ripeto, che non sarebbe servito a nulla.
+Riesco talvolta a non pensare a nulla, senza neppure dover pensare, come L’Amico Pierrot, alla morte di Luigi XVI: “tutto a un tratto mi rendo conto che sono lì, che il «metrò» si è appena fermato e che avendo lasciato la stazione Dugommier circa novanta secondi prima, adesso sono né più né meno a Daumesnil. E ciò nonostante, non sono riuscito a pensare il nulla. Come pensare il nulla? Come pensare il nulla senza mettere automaticamente qualcosa intorno a questo nulla, senza farne un buco nel quale ci si affretta a mettere qualcosa, una pratica, una funzione, un destino, uno sguardo, un bisogno, una mancanza, un sovrappiù…?
+Ho provato a seguire docilmente quest’idea molle. Ho incontrato molti spazi inutilizzabili, e molti spazi inutilizzati. Ma non volevo né l’inutilizzabile, né l’inutilizzato, bensì l’inutile. Come scacciare le funzioni, i ritmi, le abitudini, come scacciare la necessità? Ho immaginato che abitavo un appartamento immenso, talmente immenso che non riuscivo mai a ricordarmi quante stanze ci fossero (l’avevo saputo un tempo, “ma l’avevo dimenticato, e sapevo di essere ormai troppo vecchio per ricominciare un conteggio così complicato): tutte le stanze, eccetto una, sarebbero servite a qualcosa. L’essenziale era trovare quest’ultima. Non era più difficile insomma, che per i lettori della Biblioteca di Babele trovare il libro che desse la chiave di tutti gli altri. C’era effettivamente qualcosa di abbastanza vicino alla vertigine borgesiana a volersi rappresentare una sala riservata all’ascolto della Sinfonia n. 48 in do, detta Maria Teresa, di Joseph Haydn, un’altra consacrata alla lettura del barometro o alla pulizia del mio alluce destro…
+Ho pensato a quando il vecchio principe Bolkonskij, inquieto per la sorte del figlio, cerca invano per tutta la notte, di camera in camera, con una fiaccola in mano, seguito dal servo Tichon che porta delle coperte di pelliccia, il letto dove finalmente prenderà sonno. Ho pensato a un romanzo di fantascienza nel quale la nozione stessa di habitat sarebbe scomparsa; ho pensato a un’altra novella di Borges (L’immortale) nella quale uomini ormai privi della necessità di vivere e di morire, hanno costruito palazzi in rovina e scale inutilizzabili; ho pensato a certe stampe di Escher, a certi quadri di Magritte; “ho pensato a una gigantesca scatola di Skinner, una camera interamente tappezzata di nero, con un unico pulsante su uno dei muri: premendo il pulsante, appare per un breve istante qualcosa come una croce di Malta grigia, su fondo bianco…; ho pensato alle grandi Piramidi e agli interni delle chiese di Saenredam; ho pensato a qualcosa di giapponese; ho pensato al vago ricordo che avevo di un testo di Heissenbüttel nel quale il narratore scopre una stanza senza porte né finestre; ho pensato a sogni che avevo fatto sullo stesso tema, in cui scoprivo proprio nel mio appartamento una stanza che non conoscevo…
+Non sono mai giunto a qualcosa di veramente soddisfacente. Ma non penso d’aver perso del tutto il mio tempo provando a oltrepassare questa linea improbabile: attraverso questo sforzo, mi sembra che traspaia qualcosa che potrebbe essere uno statuto dell’abitabile…”
+“Continuare finché il luogo diventi improbabile fino a provare, per un breve istante, l’impressione di essere in una città straniera, o meglio ancora, fino a non capire più che cosa succeda e che cosa non succeda, finché il luogo intero divenga estraneo, e non si sappia neanche più che tutto questo si chiama città, strada, palazzi, marciapiedi…
+Far piovere piogge diluviali, rompere tutto, far crescere l’erba, sostituire la gente con delle mucche, veder apparire, all’incrocio tra rue du Bac e boulevard Saint-Germain, cento metri al di sopra dei tetti dei palazzi, King-Kong, o il topolino ingigantito di Tex Avery!
+O anche: sforzarsi di immaginare il più precisamente possibile, sotto la rete stradale, il groviglio delle fognature, il passaggio delle linee del metrò, la proliferazione invisibile e sotterranea dei condotti (elettricità, gas, linee telefoniche, condutture dell’acqua, rete della posta pneumatica) senza la quale non ci sarebbe traccia di vita in superficie.
+Sotto, proprio al disotto, resuscitare l’eocene: il calcare da molare, le marne e il pietrisco, il gesso, il calcare lacustre di Saint-Ouen, le sabbie di Beauchamp, il calcare grezzo, le sabbie e le ligniti della regione di Soissons, l’argilla plastica, la creta.”
+
+
+“Ho incominciato a fare, ogni mese, la descrizione di due di questi luoghi. Una di queste descrizioni è fatta sul luogo stesso e vuol essere la più neutra possibile: seduto in un caffè, o camminando per la strada, con un taccuino e una penna in mano, mi sforzo di descrivere le case, i negozi, la gente che incontro, i manifesti, e in generale, tutti i particolari che attirano il mio sguardo. L’altra descrizione è fatta in un posto diverso dal luogo in questione: mi sforzo allora di descriverlo a memoria e di rievocare a proposito di questo luogo tutti i ricordi che mi vengono in mente, sia gli avvenimenti che vi si sono svolti, sia la gente che vi ho incontrato. Quando queste descrizioni sono finite, le infilo in una busta che sigillo con ceralacca. A più riprese, mi sono fatto accompagnare sui luoghi che descrivevo da un(a) amico(a) fotografo(a) che, o liberamente, o seguendo le mie indicazioni, ha fatto delle foto che ho allora infilato, senza guardarle (eccetto una sola) nelle buste corrispondenti; mi è capitato anche di infilare in queste buste diversi elementi capaci di fungere in seguito da testimonianze, per esempio i biglietti del metrò, oppure gli scontrini delle consumazioni, o i biglietti del cinema, o dei dépliant, ecc.
+Ricomincio ogni anno queste descrizioni avendo cura, grazie a un algoritmo al quale ho già fatto allusione (biquadrato latino ortogonale, in questo caso d’ordine 12), primo, di descrivere ciascuno di questi luoghi in un diverso mese dell’anno, secondo, di non descrivere mai nello stesso mese la stessa coppia di luoghi.
+Questa impresa, il cui principio ricorda in un certo qual modo le «capsule del tempo», si protrarrà quindi per dodici anni, finché tutti i luoghi siano stati descritti due volte dodici volte. L’anno scorso, troppo preoccupato dalle riprese di Un uomo che dorme (nel quale apparivano tra l’altro la maggior parte di questi luoghi), ho in realtà saltato l’anno ’73 e quindi solamente nell’81 sarò in possesso (se però non accumulo altro ritardo…) dei 288 testi scaturiti da questa esperienza. Saprò allora se ne valeva la pena: infatti, non mi aspetto nient’altro che la traccia di un triplice invecchiamento: quello dei luoghi stessi, quello dei miei ricordi e quello della mia scrittura.”
+“La città
+
+Non cercare di trovare troppo rapidamente una definizione della città; non è cosa da poco, e ci sono molte probabilità di sbagliarsi.
+Innanzitutto, fare l’inventario di quanto si vede. Elencare ciò di cui si è sicuri. Stabilire distinzioni elementari; per esempio tra quello che è la città e quello che non è la città.
+Interessarsi a ciò che separa la città da ciò che non è la città. Osservare quello che succede quando finisce la città. Per esempio (ho già affrontato questo argomento a proposito delle strade), un metodo del tutto infallibile per sapere se ci si trova dentro Parigi o fuori Parigi consiste nel guardare il numero degli autobus: se hanno due cifre, si è dentro Parigi, se hanno tre cifre, si è fuori Parigi (purtroppo non è così infallibile; ma, in linea di massima, dovrebbe esserlo).
+Riconoscere che le periferie hanno una forte tendenza a non restare periferie.
+Notare bene, che la città non è sempre stata quello che è. [...]
+
+Esercizi
+Descrivere le operazioni che si effettuano quando si prende il metrò con la stessa minuziosità del Baedeker per la metropolitana di Londra nel 1907
+Ripensare a certe proposte fatte dai Surrealisti per abbellire la città: 
+“L’obelisco: arrotondarlo e poggiare in cima un pennino d’acciaio su misura
+La torre Saint-Jacques: incurvarla leggermente
+Il leone di Belfort: fargli rosicchiare un osso e girarlo verso ovest
+Il Pantheon: tagliarlo verticalmente ed allontanare le due metà di 50 centimetri
+Cercar di calcolare, con l’aiuto di carte e piante adeguate, un itinerario che permetterebbe di prendere successivamente tutti gli autobus della capitale.
+Cercare d’immaginare che cosa diverrà Parigi:
+Parigi diverrà il giardino d’inverno; – alberi da frutto a spalliera sul boulevard. La Senna filtrata e calda, – abbondanza di pietre preziose finte, – prodigalità della doratura, – illuminazione delle case – verrà immagazzinata la luce, poiché ci sono corpi che hanno tale proprietà, come lo zucchero, la carne di certi molluschi e il fosforo di Bologna. Si avrà l’obbligo di far dipingere le facciate delle case con la sostanza fosforescente e la loro radiazione illuminerà le strade. Gustave Flaubert (Abbozzi di Bouvard et Pécuchet, piano finale, Pléiade, vol. 2, p. 986)”
+
+
+“Giocare con lo spazio
+
+Giocare coi grandi numeri (fattoriali, serie di Fibonacci, progressioni geometriche):
+Distanza tra la Terra e la Luna: una cartina da sigaretta talmente fine che ne occorrerebbero 1000 per ottenere un millimetro, piegata in due per 49 volte di seguito;
+Distanza tra la Terra e il Sole: la stessa, piegata in due per 58 volte di seguito;
+Distanza tra Plutone e il Sole: sempre la stessa: piegandola 4 volte di più sarebbe appena sufficiente, ma piegandola 5 volte di più, verrebbe superata di poco più di 3 000 000 000 di chilometri;
+Distanza tra la Terra e Alfa del Centauro: 15 piegature in più;
+Giocare con le distanze: preparare un viaggio che vi permetterà di visitare o di percorrere tutti i luoghi che si trovano a 314,60 km dal vostro domicilio;
+Guardare sulle piantine, sulle carte dello Stato Maggiore il cammino percorso.
+Giocare con le misure: riabituarsi ai piedi e alle leghe (se non altro per leggere più agevolmente Stendhal, Dumas o Jules Verne); cercare, una buona volta per tutte, di farsi un’idea precisa sul miglio marino (e contemporaneamente, sul nodo); ricordarsi che una giornata è un’unità di superficie: è la superficie che un bracciante può arare in una giornata.
+Giocare con lo spazio:
+Provocare un’eclissi di sole sollevando il dito mignolo (come fa Leopold Bloom nell’Ulisse).
+Farsi fotografare mentre si sostiene la torre di Pisa…
+Cominciare ad abituarsi a vivere in stato di imponderabilità:
+dimenticare le verticali e le orizzontali: incisioni d’Escher, l’interno dei veicoli interplanetari in 2001, Odissea nello spazio.
+Meditare su questi due pensieri geniali (e tra l’altro complementari):
+Penso spesso alla quantità di manzo che occorrerebbe per fare un brodo con il lago di Ginevra. (Pierre Dac, L’os à moelle)
+Gli elefanti sono generalmente disegnati più piccoli che nella realtà, ma una pulce sempre più grande. Jonathan Swift, Pensieri su svariati argomenti”
+
+--------------------
+
+
+<span class="autore">Sophie Calle e Paul Auster</span> 
+<i>Gotham handbook</i> 
+
+Personal Instruction for S.C.
+‘On How to Improve Life in New York City
+(Because she asked…)
+Paul Auster
+
+Smiling
+Smile when the situation doesn't call for it. Smile when you're feeling angry, when you're feeling miserable, when you're feeling most crushed by the world--and see if it makes any difference: a Smile at strangers in the street. New York can be dangerous, so you must be careful. If you prefer, smile only at female strangers. (Men are beasts, and they must not be given the wrong idea.) Nevertheless, smile as often as possible at people you don't know. Smile at the bank teller who gives you your money, at the waitress who gives you your food, at the person sitting across from you on the IRT.
+See if anyone smiles back at you.
+Keep track of the number of smiles you are given each day.
+Don't be disappointed when people don't smile back at you.
+Consider each smile you receive a precious gift. 
+
+Talking to Strangers
+There will be people who talk to you after you smile at them. You must be prepared with flattering comments.
+Some of these people will talk to you because they feel confused or threatened or insulted by your show of friendliness. ("You got a problem, lady?") Plunge in immediately with a disarming compliment. "No, I was just admiring your beautiful tie." Or: "I love your dress."
+Others will talk to you because they are friendly souls, happy to respond to the human overtures that come their way. Try to keep these conversations going as long as you can. It doesn't matter what you talk about. The important thing is to give of yourself and see to it that some form of genuine contact is made. 
+If you find yourself running out of things to say, bring up the subject or the weather. Cynics regard this as a banal topic, but the fact is that no subject gets people talking faster. Stop and think about it for a moment, and you’ll begin to see a metaphysical, even religious quality to this preoccupation with wind-chill factors and Central Park snowfall accumulations. Weather is the great equalizer. There is nothing anyone can do about it, and it affects us all in the same way--rich and poor black au white, healthy and sick. The weather makes no distinctions when it rains on me, it also rains on you. Unlike most of the problems we face, it is not a condition created by man. It comes from nature, or God, or whatever else you want to call the forces in the universe we cannot control. To discuss the weather with a stranger is to shake hands and put aside your weapons. It is a sign of good will, an acknowledgement
+of your common humanity with the person you are talking to.
+With so many things driving us apart, with so much hatred and discord in the air, it is good to remember the things that bring us together. The more we insist on them in our dealings with strangers, the better morale in the city will be. 
+
+Beggars and Homeless People
+I'm not asking you to reinvent the world. I just want you to pay attention to it, to think about the things around you more than you think about yourself. At least while you're outside, walking down the street on your way from here to there.
+Don’t ignore the miserable ones. They are everywhere, and a person can grow so accustomed to seeing them that he begins to forget they are there. Don't forget.
+I'm not asking you to give all your money to the poor. Even if you did, poverty would still exist (and have one more member among its ranks).
+At the same time, it's our responsibility as human beings not to harden our hearts. Action is necessary, no matter how small or hopeless our gestures might seem to be.
+Stock up on bread and cheese. Every time you leave the house, make three or four sandwiches and put them in your pocket. Every time you see a hungry person, give him a sandwich.
+Stock up on cigarettes as well. Common wisdom says that cigarettes are bad for your health, but what common wisdom neglects to say is that they also give great comfort to the people who smoke them.
+Don't just give one or two. give away whole packs.
+If you find your pockets can't hold enough sandwiches, go to the nearest MacDonald's and buy as many meal coupons as you can afford. Give these coupons away when you're out of cheese sandwiches. 
+You might not like the food at MacDonald's, but most people do. Considering the alternatives, they give pretty good value for the money.
+These coupons will be especially helpful on cold days. Not only will the hungry person be able to fill his stomach, he'll be able to go inside somewhere and get warm. 
+If you can't think of anything to say when you give the coupon to the hungry person, talk about the weather.
+
+Cultivating a Spot
+People are not the only ones neglected in New York. Things are neglected as well. I don't just mean big things like bridges and subway tracks, I mean the small, barely noticeable things standing right in front of our eyes: patches of sidewalk, walls, park benches.
+Look closely at the things around and you'll see that nearly everything is falling apart. 
+Pick one spot in the city and begin to think of it as yours. It doesn't matter where, and it doesn't matter what. A street corner, a subway entrance, a tree in the park. Take on this place as your responsibility. Keep it clean. Beautify it. Think of it as an extension of who you are, as a part of your identity. Take as much pride in it as you would in your own home.
+Go to your spot every day at the same time. Spend an hour watching everything that happens to it, keeping track of everyone who passes by or stops or does anything there. Take notes, take photographs. Make a record of these daily observations and see if a
+learn anything about the people or the place or yourself.
+Smile at the people who come there. Whenever possible, talk to them. If you can't think of anything to say, begin by talking about the weather.
+March 5, 1994
+
+--------------------
+
+
+<span class="autore">Ettore Sottsass</span> 
+<i>Scritto di notte</i>
+
+“La paura che io non avevo, l’ho «vista» sul viso di mia madre quando è uscita una biscia, o magari una vipera, dalla coperta distesa sul prato. La paura che io non avevo, l’ho «vista» sul viso di mia madre quando il cavallo che tirava il biroccio è impazzito, chissà perché, e mia madre non riusciva a fermarlo. La percezione dell’ignoto che certamente io non avevo, l’ho «vista» sulla neve, nel sangue del corridore di slittino che si era massacrato contro una roccia. Lo stupore che io non avevo, l’ho «visto» quando un gigantesco pallone aerostatico è sceso vicino al paese e due uomini vestiti di nero, con la testa di cuoio nero e occhiali grandissimi, sono usciti da una enorme cesta di paglia. E la contentezza, quella rara, la contentezza cosmica, totale, che fa camminare i bambini saltellando e ridendo, l’ho «sentita» quando camminavo dentro alla foresta esageratamente silenziosa, esageratamente profumata, esageratamente amica, accompagnato da un uomo grande e grosso con i capelli rossi e un po’ di barba rossa.” 
+
+--------------------
+
+
+<span class="autore">Marcel Proust</span> 
+<i>Alla ricerca del tempo perduto</i> 
+
+“un giorno d’inverno, al mio ritorno a casa, mia madre, vedendomi infreddolito, mi propose di bere, contrariamente alla mia abitudine, una tazza di tè. Dapprima rifiutai, poi, non so perché, cambiai idea. Mandò a prendere uno di quei dolci corti e paffuti che chiamano ‘Petites Madeleines’ che sembrano modellati dentro la valva scanalata di una “cappasanta”. E subito, meccanicamente, oppresso dalla giornata uggiosa e dalla prospettiva di un domani malinconico, mi portai alle labbra un cucchiaino di tè nel quale avevo lasciato che s’ammorbidisse un pezzetto di ‘madeleine’. Ma nello stesso istante in cui il liquido al quale erano mischiate le briciole del dolce raggiunse il mio palato, io trasalii, attratto da qualcosa di straordinario che accadeva dentro di me. Una deliziosa voluttà mi aveva invaso, isolata, staccata da qualsiasi nozione della sua causa. Di colpo mi aveva reso indifferenti le vicissitudini della vita, inoffensivi i suoi disastri, illusoria la sua brevità, agendo nello stesso modo dell’amore, colmandomi di un’essenza preziosa: o meglio, quell’essenza non era dentro di me, io ero quell’essenza. Avevo smesso di sentirmi mediocre, contingente, mortale. Da dove era potuta giungermi una gioia così potente? Sentivo che era legata al sapore del tè e del dolce, ma lo superava infinitamente, non doveva condividerne la natura. Da dove veniva? Cosa significava? Dove afferrarla? Bevo una seconda sorsata nella quale non trovo nulla di più che nella prima, una terza che mi dà un po’ meno della seconda. È tempo che mi fermi, la virtù del filtro sembra diminuire. È chiaro che la verità che cerco non è lì dentro, ma in me. La bevanda l’ha risvegliata, ma non la conosce, e non può che ripetere indefinitamente, ma con sempre minor forza, la stessa testimonianza che io non riesco a interpretare e che vorrei almeno poterle chiedere di nuovo ritrovandola subito intatta, a mia disposizione, per un chiarimento decisivo. Poso la tazza e mi volgo verso il mio spirito. Trovare la verità è compito suo. Ma in che modo? Grave incertezza, ogni volta che lo spirito si sente inferiore a sé stesso; quando il cercatore fa tutt’uno con il paese ignoto dove la ricerca deve aver luogo e dove tutto il suo bagaglio non gli servirà a nulla. Cercare? Di più: creare. Eccolo faccia a faccia con qualcosa che non esiste ancora e che lui solo può realizzare e far entrare, poi, nel raggio della sua luce.
+
+[…] A palpitare così in fondo al mio essere sarà, certo, l’immagine, il ricordo visivo che, legato a quel sapore, si sforza di seguirlo fino a me. Ma troppo lontano, troppo confusamente si dibatte; colgo a stento il riflesso neutro in cui si confonde l’inafferrabile vortice dei colori rimescolati; ma non arrivo a distinguere la forma, unico interprete al quale potrei chiedere di tradurmi la testimonianza del suo contemporaneo, del suo inseparabile compagno, il sapore, di spiegarmi di quale circostanza particolare, di quale epoca del passato si tratta.
+
+Giungerà mai alla superficie della mia coscienza lucida quel ricordo, quell’istante remoto che l’attrazione di un identico istante è venuta così da lontano a sollecitare, a scuotere, a sollevare nel mio io più profondo?”
+
+--------------------
+
+
+<span class="autore">Julio Cortázar</span> 
+<i>Último round</i>
+
+In un punto della bibliografia di cui non voglio ricordarmi, si è spiegato qualche volta che esistono scale per salire e scale per scendere; ciò che non si è detto allora è che possono esistere anche scale per andare all’indietro.
+I fruitori di questi utili dispositivi capiranno, senza troppo sforzo, che qualsiasi scala va all’indietro se la si sale di spalle, ma ciò che resta da vedere in questi casi è il risultato di un processo così insolito.
+Si faccia la prova con qualsiasi scalinata esterna.
+Una volta superata la prima sensazione di disagio e persino di vertigine, si scoprirà ad ogni scalino una nuova area che, sebbene faccia parte dell’area dello scalino precedente, allo stesso tempo la corregge, la critica e la amplia. 
+Si pensi che appena poco tempo prima, l’ultima volta che si era salita questa scala nel modo abituale, il mondo retrostante veniva annullato dalla scala stessa, dalla sua ipnotica successione di gradini; per contro, basterà salirla all’indietro perché un orizzonte limitato all’inizio dal muro del giardino, balzi ora fino al campetto di Peñaloza, per poi abbracciare il mulino della Turca, irrompere sui pioppi del cimitero e, con un po’ di fortuna, raggiungere il vero orizzonte, quello della definizione che ci insegnava la signorina della terza elementare. 
+E il cielo? E le nuvole? Si contino quando si è in cima, si beva il cielo che dal suo immenso imbuto ci cade in piena faccia. 
+Forse più tardi, quando si volterà ed entrerà all’ultimo piano di casa sua, nella sua vita domestica e quotidiana, capirà che anche lì avrebbe dovuto guardare molte cose in quel modo, che anche in una bocca, in un amore, in un romanzo, avrebbe dovuto salire all’indietro. 
+Ma faccia attenzione, è facile inciampare e cadere. 
+Ci sono cose che si lasciano vedere solo salendo all’indietro e altre che non vogliono, che hanno paura di quella salita che le costringe ad esporsi così tanto; ostinate nel proprio aspetto e nella propria maschera si vendicano crudelmente di chi sale all’indietro per vedere il resto, il campetto di Peñaloza o i pioppi del cimitero.
+</p>
+        </div>
     </div>
 
     </div>
 
     <button class="download-btn" onclick="window.print()">download as pdf</button>
 
-    <script src="index.js"></script>
+    <script src="index.js?v=2"></script>
 
 </body>
 

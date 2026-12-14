@@ -302,6 +302,18 @@
             display: none;
         }
 
+        .lang-fr {
+            display: none;
+        }
+
+        body.fr .lang-fr {
+            display: block;
+        }
+
+        body.fr .lang-it {
+            display: none;
+        }
+
         .translation-note {
             display: none;
             font-size: 11px;
@@ -312,8 +324,18 @@
             text-align: right;
         }
 
-        body.en .translation-note {
+        body.en .translation-note,
+        body.fr .translation-note {
             display: block;
+        }
+
+        .note-fr,
+        body.fr .note-en {
+            display: none;
+        }
+
+        body.fr .note-fr {
+            display: inline;
         }
 
         .lang-switch-desktop .translation-note {
